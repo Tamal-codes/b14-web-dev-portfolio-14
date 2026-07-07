@@ -1,0 +1,297 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+header {
+    background-color: rgb(185, 185, 185);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding: 8px 0px;
+
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 15px;
+    align-items: center;
+}
+
+ul li a {
+    text-decoration: none;
+    color: black;
+
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.logo-r {
+    color: rgb(170, 97, 230);
+}
+
+.common-btn {
+    background-color: orangered;
+    padding: 5px 4px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+.hero-parent-root {
+    background-color: lightgray;
+}
+
+.hero-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    background-color: rgb(210, 215, 216);
+
+}
+
+.hero-left h2 {
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.hero-left p {
+    font-size: 20px;
+    font-weight: 600px;
+
+}
+
+.outline-btn {
+    background-color: white;
+    padding: 5px 4px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    color: rgb(230, 174, 72);
+    border: none;
+    border: 1px solid;
+    cursor: pointer;
+}
+
+.about-parent {
+    background-color: rgb(255, 255, 255);
+    margin: 70px auto;
+    text-align: center;
+    padding: 75px;
+    border-radius: 10px;
+
+}
+
+.about-parent p {
+    margin: 10px auto;
+}
+
+.about-box {
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-parent .box {
+    background-color: lightblue;
+    border-radius: 5px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+/* what i do css section */
+.what-i-do-parent {
+    margin: 60px auto;
+    text-align: center;
+
+}
+
+.what-i-do-card-container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+
+}
+
+.what-i-do-card-container .what-i-do-card {
+    border: 2px solid rgb(114, 114, 113);
+    padding: 8px;
+    border-radius: 5px;
+    box-shadow: inset;
+    cursor: pointer;
+    text-align: left;
+
+
+}
+
+.what-i-do-card-container .what-i-do-card h2 {
+    margin: 10px;
+}
+
+.what-i-do-card-container .what-i-do-card p {
+    color: #757575;
+    font-size: small;
+}
+
+/* self do  */
+
+
+.resume-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+
+}
+
+.summary-head {
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.main-head {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.paragraph {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.paragraph p {
+    color: #757575;
+}
+
+.second-head {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.paragraph-s2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* amazing style */
+.my-amazing-parent {
+    text-align: center;
+}
+
+.gallary {
+    margin-top: 20px;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    grid-template-areas:
+        "one tow three"
+        "four tow six"
+        "four five six";
+}
+
+.gallary img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.box-1 {
+    grid-area: one;
+}
+
+.box-2 {
+    grid-area: two;
+
+}
+
+.box-3 {
+    grid-area: three;
+
+}
+
+.box-4 {
+    grid-area: four;
+
+}
+
+.box-5 {
+    grid-area: five;
+
+}
+
+.box-6 {
+    grid-area: six;
+
+}
+footer{
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+    margin-top: 70px!important;
+    background-color: rgb(252, 203, 203);
+    padding: 20px;
+    border-radius: 10px;
+
+
+   
+}
+footer form{
+    padding: 10px;
+    margin-right: 80px;
+}
+footer form input, footer form textarea{
+    border: none;
+    outline:none;
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: block;
+    width:100% ;
+margin-bottom: 8px;
+
+
+}
+footer-left p{
+    margin: 10px 0px;
+
+
+}
+.footer-icon-parent span{
+    color: rgb(1, 46, 143);
+    font-size: 30px;
+}
